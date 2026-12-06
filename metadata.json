@@ -1,0 +1,6 @@
+{
+  "name": "KeyChat",
+  "description": "Privacy-first browser-only BYOK AI chat workspace with multi-provider LLMs, local document RAG, live web search, and read-only Gmail grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
